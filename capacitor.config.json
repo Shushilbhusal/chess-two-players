@@ -1,0 +1,9 @@
+{
+  "appId": "com.chess.twoplayers",
+  "appName": "Chess",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#0b1120",
+    "allowMixedContent": false
+  }
+}
