@@ -4,6 +4,9 @@ A complete two-player chess game for one screen (hot-seat). Tap a piece, tap whe
 Built with **React 19 + TypeScript + Vite** as an installable, offline-first PWA, and wrapped
 as a native Android app with Capacitor.
 
+- **Play in the browser:** https://shushilbhusal.github.io/chess-two-players/
+- **Android APK:** see the [Releases](../../releases) page, or the Actions tab (workflow artifact)
+
 ## Features
 
 - All chess rules: legal move generation with checks and pins, castling, en passant,
@@ -15,7 +18,20 @@ as a native Android app with Capacitor.
   files inside the app so it never needs a network.
 - Mobile-first layout, sized for phones and tablets first.
 
-## Play in a browser
+## Install on Android
+
+Either:
+
+1. Open https://shushilbhusal.github.io/chess-two-players/ in Chrome on the phone, then
+   menu (⋮) → **Add to Home screen**. It runs full-screen and offline.
+2. Or download `chess-android.apk` from the [Releases](../../releases) page and open it on the
+   phone (allow "install unknown apps" for the browser once). It is a debug build, signed with
+   the standard Android debug key.
+
+The APK is built by the `Build Android APK` GitHub Actions workflow, so it always matches the
+current source.
+
+## Development
 
 ```bash
 npm install
@@ -24,17 +40,12 @@ npm run build    # production build into dist/
 npm run preview  # serve the production build
 ```
 
-Deploy `dist/` to any static host. This repo includes a GitHub Actions workflow that builds
-and publishes to GitHub Pages on every push to `main` (the repository's Pages source must be
-set to **GitHub Actions**).
+Deploying: the `Deploy to GitHub Pages` workflow builds and publishes `dist/` on every push to
+`main`.
 
-## Android
+## Native build on your machine
 
-A ready-to-install APK is attached to the [Releases](../../releases) page of this repository:
-download `chess-android.apk` on the phone and open it (allow "install unknown apps" for the
-browser once). It is a debug build, signed with the standard Android debug key.
-
-To build it yourself you need JDK 21 and the Android SDK (compileSdk 37):
+Needs JDK 21 and the Android SDK (compileSdk 37):
 
 ```bash
 npm install
